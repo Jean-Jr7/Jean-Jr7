@@ -1,4 +1,4 @@
-# Olá, eu sou o Jean Rodrigues! 👋
+# Jean Rodrigues! 
 
 🎓 Pós-graduando em **Ciência de Dados com Inteligência Artificial** | Formado em **Análise e Desenvolvimento de Sistemas**  
 💼 **Data Product Analyst | Data Products & AI** (Ex-Banco Daycoval & Ex-Banco Bradesco)  
